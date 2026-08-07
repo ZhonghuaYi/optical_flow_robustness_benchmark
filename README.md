@@ -25,6 +25,20 @@ e6a4cd731a3b5429175042e78a8db95e2c7ced47a22b65c15ac0642fafd2be28  samples.zip
 The applicable source-data attribution and redistribution conditions are
 included with the dataset.
 
+## Complete corruption demo
+
+[![Animated preview of all KITTI-FC and GoPro-FC corruptions and severity levels](assets/ofb_corruption_demo_readme.webp)](https://huggingface.co/datasets/Zhonghua/optical-flow-benchmark-samples/resolve/v1.0-review/ofb_corruption_demo_web_h264.mp4)
+
+The animated preview covers the complete 117-second sequence at a reduced
+frame rate, rather than a selected subset. It presents clean inputs and
+severity levels 1--5 for all 20 KITTI-FC corruptions and all 24
+GoPro-FC-30FPS corruptions. Click the preview to play the web-compatible H.264
+version with video controls.
+
+- [Play the complete web-compatible demo](https://huggingface.co/datasets/Zhonghua/optical-flow-benchmark-samples/resolve/v1.0-review/ofb_corruption_demo_web_h264.mp4)
+- [Download the full-resolution RGB lossless master](https://huggingface.co/datasets/Zhonghua/optical-flow-benchmark-samples/resolve/v1.0-review/ofb_corruption_demo_complete_rgb_lossless.mp4?download=true)
+- [View the timestamp index](https://huggingface.co/datasets/Zhonghua/optical-flow-benchmark-samples/resolve/v1.0-review/ofb_corruption_demo_complete_index.csv)
+
 
 ## TODO
 - [ ] Provide evaluate code for all models mentioned in the paper.
