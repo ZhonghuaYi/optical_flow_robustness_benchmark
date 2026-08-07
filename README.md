@@ -1,11 +1,35 @@
 # optical_flow_robustness_benchmark
 Official repository for "Benchmarking the Robustness of Optical Flow Estimation to Corruptions"
 
+## Representative benchmark samples
+
+For convenient inspection without downloading the complete materialized
+benchmarks, we provide a versioned representative subset of KITTI-FC and
+GoPro-FC on Hugging Face:
+
+- [Dataset page (v1.0-review)](https://huggingface.co/datasets/Zhonghua/optical-flow-benchmark-samples/tree/v1.0-review)
+- [Direct download: samples.zip](https://huggingface.co/datasets/Zhonghua/optical-flow-benchmark-samples/resolve/v1.0-review/samples.zip?download=true)
+
+The archive contains 2,824 PNG files (3,056,793,671 bytes; approximately
+2.85 GiB). It includes representative paired-frame samples for inspecting the
+data layout and the visual effects of the available corruption-severity
+settings. It is not a replacement for the complete benchmark evaluation
+splits described below.
+
+SHA-256:
+
+```text
+e6a4cd731a3b5429175042e78a8db95e2c7ced47a22b65c15ac0642fafd2be28  samples.zip
+```
+
+The applicable source-data attribution and redistribution conditions are
+included with the dataset.
+
 
 ## TODO
 - [ ] Provide evaluate code for all models mentioned in the paper.
 - [ ] Provide easy-to-use interface to evaluate optical flow models.
-- [ ] Provide low disk usage version of KITTI-FC and GoPro-FC.
+- [x] Provide representative low-disk-usage samples of KITTI-FC and GoPro-FC.
 
 
 ## Setup
@@ -50,4 +74,3 @@ We provide sample code which are used to create KITTI-FC and GoPro-FC in `KITTI_
   year={2024}
 }
 ```
-
